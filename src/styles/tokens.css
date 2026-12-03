@@ -1,0 +1,28 @@
+/* Colours, fonts and sizes. Change the look here. */
+@font-face { font-family: 'Syncopate'; src: url('/fonts/syncopate.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+/* Orbitron (weight 500) with the missing Slovak letters added, renamed per its licence. */
+@font-face { font-family: 'SB Label'; src: url('/fonts/sb-label.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --ground: #161826;
+  --plum: #2a1a2e;
+  --surface: #232532;
+  --text: #e9e9ed;
+  --accent: #9184d9;
+  --accent-300: #d2cefd;
+  --n-100: #f3f5fe; --n-300: #cfd3e5; --n-400: #b2b6ca; --n-500: #9397ab; --n-700: #595d6c; --n-800: #3f424d; --n-900: #292b31;
+
+  --r-s: 4px; --r-m: 8px; --r-l: 14px; --r-sheet: 26px;
+  --s-1: 2.8px; --s-2: 5.6px; --s-3: 8.4px; --s-4: 11.2px; --s-6: 16.8px; --s-8: 22.4px; --s-12: 44.8px; --s-16: 72px;
+
+  --edge: 0 0 0 1px var(--n-800);
+  --raised: 0 0 0 1px var(--n-700), 0 6px 18px rgba(0, 0, 0, .55);
+
+  --f-head: 'Syncopate', system-ui, sans-serif;
+  --f-num: 'SB Label', ui-monospace, monospace;
+  --f-body: 'Inter', system-ui, sans-serif;
+
+  --header-h: 58px;
+  --wrap: 1080px;
+  --pad: 20px;
+}

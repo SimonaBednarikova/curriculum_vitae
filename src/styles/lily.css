@@ -1,0 +1,4 @@
+.lily-still { width: 100%; height: 100%; object-fit: contain; transition: opacity .6s; }
+.lily-canvas { position: fixed; left: 0; top: 0; z-index: 31; pointer-events: none; transform-origin: 0 0; opacity: 0; visibility: hidden; }
+/* once WebGL is running, the moving lily replaces the stills */
+html.lily-live .lily-still { opacity: 0; }

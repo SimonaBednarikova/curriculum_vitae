@@ -1,0 +1,162 @@
+{
+  "_help": "All site text. Bilingual values look like {\"en\": \"...\", \"sk\": \"...\"}. Empty \"\" = not ready yet (a placeholder is shown). Image paths point into the public/ folder: put a file with that name there and it appears.",
+
+  "person": {
+    "name": "Simona Bednáriková",
+    "birthDate": "2003-01-25",
+    "email": "simbed03@gmail.com",
+    "location": { "en": "Bratislava, Slovakia", "sk": "Bratislava, Slovensko" },
+    "tagline": {
+      "en": "Data Science MSc student building AI tools that cut quarterly reporting from 84 to 12 hours.",
+      "sk": "Študentka inžinierskej Data Science, ktorá stavia AI nástroje. Kvartálny reporting skrátila z 84 na 12 hodín."
+    }
+  },
+
+  "meta": {
+    "title": "Simona Bednáriková · CV",
+    "description": "Data Science MSc student in Bratislava building AI tools. CV, websites and the fun part."
+  },
+
+  "cv": {
+    "en": "cv/Simona-Bednarikova-CV-en.pdf",
+    "sk": "cv/Simona-Bednarikova-CV-sk.pdf"
+  },
+
+  "education": [
+    { "years": "2025–28", "title": { "en": "Ing. Data Science in Economics", "sk": "Ing. Dátová veda v ekonómii" }, "place": { "en": "University of Economics in Bratislava", "sk": "Ekonomická univerzita v Bratislave" } },
+    { "years": "2023–25", "title": { "en": "Bc. Data Science", "sk": "Bc. Dátová veda" }, "place": { "en": "Comenius University · thesis grade A", "sk": "Univerzita Komenského · práca na A" } }
+  ],
+
+  "experience": [
+    { "years": { "en": "2020–now", "sk": "2020–teraz" }, "title": { "en": "Investment Manager & IT", "sk": "Investičná manažérka & IT" }, "place": { "en": "CB ESPRI Impact One · 84 h → 12 h per quarter", "sk": "CB ESPRI Impact One · 84 h → 12 h za kvartál" } },
+    { "years": { "en": "2023–now", "sk": "2023–teraz" }, "title": { "en": "Freelance web developer", "sk": "Webová vývojárka na voľnej nohe" }, "place": { "en": "8 sites for 8 clients", "sk": "8 webov pre 8 klientov" } }
+  ],
+
+  "project": {
+    "label": { "en": "AI project", "sk": "AI projekt" },
+    "title": "Kouč v zácviku",
+    "url": "https://koucvzacviku.sk",
+    "text": {
+      "en": "Voice AI agent that role-plays patients across 25 scenarios, used by 50+ students. React, Directus, OpenAI Realtime API.",
+      "sk": "Hlasový AI agent, ktorý hrá pacienta v 25 scenároch, používa ho 50+ študentov. React, Directus, OpenAI Realtime API."
+    }
+  },
+
+  "websites": [
+    { "name": "Kouč v zácviku", "url": "https://koucvzacviku.sk", "text": { "en": "Voice AI training simulator", "sk": "Hlasový AI tréningový simulátor" }, "shot": "images/sites/koucvzacviku.jpg" },
+    { "name": "TWICIIC", "url": "https://twiciic.eu", "text": { "en": "EU Interreg project", "sk": "Projekt EÚ Interreg" }, "shot": "images/sites/twiciic.jpg" },
+    { "name": "Tu sme s vami", "url": "https://tusmesvami.sk", "text": { "en": "NGO", "sk": "Mimovládna organizácia" }, "shot": "images/sites/tusmesvami.jpg" },
+    { "name": "CB ESPRI Impact One", "url": "https://cbespri.sk", "text": { "en": "Impact investment fund", "sk": "Fond impaktných investícií" }, "shot": "images/sites/cbespri.jpg" },
+    { "name": "Gripa", "url": "https://gripa.sk", "text": "", "shot": "images/sites/gripa.jpg" },
+    { "name": "Zhiva", "url": "", "text": "", "shot": "images/sites/zhiva.jpg" }
+  ],
+
+  "skills": ["Python", "SQL", "R", "JavaScript", "React", "Directus", "HTML/CSS", "Power BI", "Excel", "Claude Skills", "OpenAI Codex", "OpenAI Realtime API"],
+
+  "languages": [
+    { "name": { "en": "Slovak", "sk": "Slovenčina" }, "level": { "en": "native", "sk": "materinský" } },
+    { "name": { "en": "Italian", "sk": "Taliančina" }, "level": "C2" },
+    { "name": { "en": "English", "sk": "Angličtina" }, "level": "B2" }
+  ],
+
+  "funProjects": [],
+
+  "signs": [
+    { "role": { "en": "Sun", "sk": "Slnko" }, "name": { "en": "Aquarius", "sk": "Vodnár" }, "glyph": "♒︎", "element": { "en": "Air", "sk": "Vzduch" }, "dates": "20.1 – 18.2", "color": "#7fffd4", "art": "images/signs/aquarius.png" },
+    { "role": { "en": "Moon", "sk": "Mesiac" }, "name": { "en": "Scorpio", "sk": "Škorpión" }, "glyph": "♏︎", "element": { "en": "Water", "sk": "Voda" }, "dates": "23.10 – 21.11", "color": "#b0568f", "art": "images/signs/scorpio.png" },
+    { "role": { "en": "Rising", "sk": "Ascendent" }, "name": { "en": "Libra", "sk": "Váhy" }, "glyph": "♎︎", "element": { "en": "Air", "sk": "Vzduch" }, "dates": "23.9 – 22.10", "color": "#f4c2c2", "art": "images/signs/libra.png" },
+    { "role": { "en": "Chinese", "sk": "Čínske" }, "name": { "en": "Water Horse", "sk": "Vodný kôň" }, "glyph": "馬", "element": { "en": "Water", "sk": "Voda" }, "dates": "2002 – 2003", "color": "#2c75ff", "art": "images/signs/horse.png" }
+  ],
+
+  "paintings": [
+    { "image": "images/paintings/painting-1.jpg", "title": "", "year": "", "medium": "" },
+    { "image": "images/paintings/painting-2.jpg", "title": "", "year": "", "medium": "" },
+    { "image": "images/paintings/painting-3.jpg", "title": "", "year": "", "medium": "" }
+  ],
+
+  "cats": [
+    {
+      "name": "Gerduška",
+      "birthYear": null,
+      "age": { "en": "14 years old", "sk": "14 rokov" },
+      "photos": ["images/cats/gerduska-1.jpg", "images/cats/gerduska-2.jpg", "images/cats/gerduska-3.jpg"]
+    },
+    {
+      "name": "Kaji",
+      "birthYear": null,
+      "age": { "en": "kitten", "sk": "mačiatko" },
+      "meaning": { "en": "火事 · “destructive fire” in Japanese", "sk": "火事 · po japonsky „ničivý oheň“" },
+      "photos": ["images/cats/kaji-1.jpg", "images/cats/kaji-2.jpg", "images/cats/kaji-3.jpg"]
+    }
+  ],
+
+  "books": [
+    { "title": "Throne of Glass", "note": { "en": "favourite: Kingdom of Ash", "sk": "najobľúbenejšia: Kingdom of Ash" }, "author": "Sarah J. Maas", "cover": "images/books/throne-of-glass.jpg" },
+    { "title": "The Picture of Dorian Gray", "author": "Oscar Wilde", "cover": "images/books/dorian-gray.jpg" },
+    { "title": "Frankenstein", "author": "Mary Shelley", "cover": "images/books/frankenstein.jpg" }
+  ],
+
+  "favourites": {
+    "colours": [
+      { "name": { "en": "Aquamarine (colour of 2003)", "sk": "Akvamarín (farba roku 2003)" }, "hex": "#7fffd4" },
+      { "name": { "en": "Blood red", "sk": "Krvavá červená" }, "hex": "#8a0303" },
+      { "name": { "en": "Baby pink", "sk": "Bledoružová" }, "hex": "#f4c2c2" },
+      { "name": { "en": "Electric blue", "sk": "Elektrická modrá" }, "hex": "#2c75ff" },
+      { "name": { "en": "Sage green", "sk": "Šalviová zelená" }, "hex": "#9caf88" },
+      { "name": { "en": "Deep plum", "sk": "Tmavá slivková" }, "hex": "#4b1d3f" }
+    ],
+    "drinks": ["Gin tonic", "Skinny Bitch", "Martini"],
+    "sparklyDrink": "",
+    "wine": ["Dunaj", "Cabernet Franc", "Pinot Noir", "Pinot Grigio"],
+    "cafes": [
+      { "name": "Jungle", "where": "Sky Park" },
+      { "name": "Oproti", "where": "Záhradnícka" },
+      { "name": "Roh", "where": "Vajnorská" }
+    ],
+    "clothing": []
+  },
+
+  "links": {
+    "linkedin": { "url": "https://www.linkedin.com/in/simona-bedn%C3%A1rikov%C3%A1-48a18b227/", "handle": "Simona Bednáriková", "avatar": "images/avatars/linkedin.jpg" },
+    "github": { "url": "https://github.com/SimonaBednarikova", "handle": "SimonaBednarikova" },
+    "instagram": { "url": "https://www.instagram.com/simonabednarikova_/", "handle": "@simonabednarikova_", "avatar": "images/avatars/instagram.jpg" },
+    "spotify": { "url": "", "handle": "", "avatar": "images/avatars/spotify.jpg" },
+    "substack": { "url": "", "handle": "", "avatar": "images/avatars/substack.jpg" }
+  },
+
+  "ui": {
+    "work": { "en": "Work", "sk": "Práca" },
+    "life": { "en": "Life", "sk": "Život" },
+    "kicker": { "en": "Curriculum vitae", "sk": "Životopis" },
+    "workTitle": { "en": "The CV", "sk": "Životopis" },
+    "lifeTitle": { "en": "The fun part", "sk": "To zábavné" },
+    "lifeTagline": { "en": "Stars, paint, cats and good coffee.", "sk": "Hviezdy, farby, mačky a dobrá káva." },
+    "age": { "en": "years old", "sk": "rokov" },
+    "download": { "en": "Download CV", "sk": "Stiahnuť CV" },
+    "education": { "en": "Education", "sk": "Vzdelanie" },
+    "experience": { "en": "Experience", "sk": "Prax" },
+    "websites": { "en": "Websites", "sk": "Weby" },
+    "skills": { "en": "Skills", "sk": "Zručnosti" },
+    "languages": { "en": "Languages", "sk": "Jazyky" },
+    "funProjects": { "en": "Fun projects", "sk": "Projekty pre radosť" },
+    "signs": { "en": "My signs", "sk": "Moje znamenia" },
+    "paint": { "en": "I paint", "sk": "Maľujem" },
+    "cats": { "en": "My cats", "sk": "Moje mačky" },
+    "reading": { "en": "Reading", "sk": "Čítam" },
+    "favourites": { "en": "Favourites", "sk": "Obľúbené" },
+    "colours": { "en": "Colours", "sk": "Farby" },
+    "drinks": { "en": "Drinks", "sk": "Drinky" },
+    "wine": { "en": "Wine", "sk": "Víno" },
+    "cafes": { "en": "Cafés in Bratislava", "sk": "Kaviarne v Bratislave" },
+    "clothing": { "en": "Wardrobe", "sk": "Šatník" },
+    "find": { "en": "Find me", "sk": "Nájdete ma" },
+    "soon": { "en": "coming soon", "sk": "čoskoro" },
+    "painting": { "en": "Painting", "sk": "Obraz" },
+    "photo": { "en": "Photo", "sk": "Fotka" },
+    "close": { "en": "Close", "sk": "Zavrieť" },
+    "prev": { "en": "Previous", "sk": "Predchádzajúce" },
+    "next": { "en": "Next", "sk": "Ďalšie" },
+    "open": { "en": "opens in a new tab", "sk": "otvorí sa na novej karte" },
+    "language": { "en": "Language", "sk": "Jazyk" }
+  }
+}
